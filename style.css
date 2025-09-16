@@ -1,0 +1,409 @@
+/* Remove all underlines from nav links (normal and hover) */
+.nav-left a,
+.nav-right a {
+  text-decoration: none !important;
+}
+
+.nav-left a:hover,
+.nav-right a:hover {
+  text-decoration: none !important;
+}
+/* Make Coffeeholics and About reference text white */
+.about-coffeeholics,
+.about-coffeeholics-desc {
+  color: #fff !important;
+}
+/* ===== About Section Text in White ===== */
+.about-title {
+  font-size: 3rem;         /* Larger font size, approximately 48px */
+  font-weight: 800;        /* Heavy/bold font weight */
+  color: #fff !important;  /* White color for contrast on dark background */
+}
+
+.about-desc {
+  font-size: 1.25rem;      /* Slightly larger text, ~20px */
+  font-weight: 500;        /* Medium font weight for readability */
+  color: #fff !important;  /* White color for legibility */
+  line-height: 1.6;        /* Comfortable line spacing */
+  max-width: 600px;        /* Limits line length for readability */
+}
+/* ===== Contact Section Form - Reference Style ===== */
+
+/* Ensure whole section is navy as per previous instructions */
+#contact {
+  background: #131a33 !important; /* Deep navy reference */
+  color: #fff; /* All text white by default */
+}
+
+/* Left text column */
+.contact-info h2,
+.contact-subtitle,
+.contact-desc {
+  color: #fff !important;
+}
+
+.contact-subtitle {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-desc {
+  font-size: 1.1rem;
+  max-width: 500px;
+  line-height: 1.5;
+}
+
+/* Form container */
+.contact-form {
+  background: #1a213d !important; /* Dark navy card like reference */
+  color: #fff !important;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.4);
+}
+
+/* Labels in white */
+.contact-form label {
+  color: #fff !important;
+}
+
+/* Inputs & textarea in lighter navy with white text */
+.contact-form input,
+.contact-form textarea {
+  background: #232c4f !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.8rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Submit button styling */
+.contact-btn {
+  background: linear-gradient(90deg, #ffb411, #ff8800) !important;
+  color: #fff !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.8rem 2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.contact-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  background: linear-gradient(90deg, #ffa600, #ffcc33) !important;
+}
+/* Base reset */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f9fbff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+
+
+/* === NAV BAR - Reference Style === */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent; /* start transparent */
+}
+
+header.scrolled {
+  background: rgba(15, 23, 42, 0.65); /* deep navy with transparency */
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+nav {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left a,
+.nav-right a {
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-right: 2rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-left a:last-child {
+  margin-right: 0;
+}
+
+.nav-left a:hover {
+  color: #ffb411; /* reference highlight yellow */
+}
+
+.nav-btn {
+  background: rgba(255, 180, 17, 0.15);
+  border: 2px solid #ffb411;
+  padding: 0.5em 1.2em;
+  border-radius: 25px;
+  color: #ffb411;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 180, 17, 0.3);
+  box-shadow: 0 0 12px #ffb411aa, 0 0 24px #ffb411aa;
+  color: #fff;
+}
+
+/* ===== Background Colors Only - Reference Style ===== */
+
+/* Hero: deep blue gradient */
+.hero-section {
+  background: linear-gradient(135deg, #0a0f1f 0%, #1e2b4a 100%) !important;
+}
+
+/* About: dark navy */
+.about-card-section {
+  background: #11172b !important;
+  color: #fff;
+}
+
+/* Work: almost black with subtle blue tint */
+.work-card-section {
+  background: #0b0f1a !important;
+}
+
+/* Skills: slightly lighter navy */
+.skills-section {
+  background: #131a33 !important;
+}
+
+/* Testimonials: dark navy/black tone */
+.testimonials-slider-section {
+  background: #0b0f1a !important;
+}
+
+/* Contact: deep navy */
+#contact {
+  background: #131a33 !important;
+  color: #fff;
+}
+
+/* Footer: leave as is unless you want to match */
+footer {
+  background: #0b0f1a !important;
+}
+
+/* Hero */
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027 0%, #1fa2ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  margin-bottom: 1rem;
+}
+.hero-subtitle { margin-bottom: 2rem; }
+.hero-buttons { display: flex; gap: 1rem; justify-content: center; }
+.hero-btn {
+  background: #1fa2ff;
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+.hero-btn.outline { background: transparent; border: 2px solid white; }
+.hero-btn:hover { background: #21d4fd; }
+
+/* About */
+.about-card-section { padding: 4rem 0; background: white; }
+.about-card-container {
+  display: flex; flex-wrap: wrap; gap: 2rem;
+  align-items: center; justify-content: center;
+}
+.about-photo { flex: 1 1 300px; position: relative; overflow: hidden; border-radius: 8px; }
+.about-photo img { transition: filter 0.4s ease; filter: brightness(70%); }
+.about-photo:hover img { filter: brightness(100%); }
+.about-card-content { flex: 2 1 400px; }
+.about-label { color: #ffb411; font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; }
+.about-title { font-size: 2.4rem; color: #263d87; }
+.about-desc { color: #444; max-width: 600px; }
+
+/* Work */
+.work-card-section { padding: 4rem 0; background: #f0f3ff; text-align: center; }
+.work-label { color: #ffb411; font-size: 0.85rem; letter-spacing: 2px; }
+.work-title { font-size: 2rem; color: #263d87; margin-bottom: 2rem; }
+/* Updated Work Title Style */
+.work-title {
+  font-size: 3rem;          /* Large, about 48px */
+  font-weight: 800;         /* Heavy/bold like Coffeeholics */
+  color: #fff !important;   /* White for clarity on dark background */
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.work-projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+/* Work Section Horizontal Slider */
+.work-projects {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 1rem;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+  user-select: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.work-projects::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.project-card {
+  position: relative;
+  min-width: 320px;  /* fixed width for uniform size */
+  max-width: 320px;  /* ensure all same width */
+  flex-shrink: 0;    /* prevent shrinking */
+  background: #23244a;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(33, 212, 253, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.project-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 48px rgba(33, 212, 253, 0.4);
+}
+
+/* -- Project thumbnail container */
+.project-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #23244a;
+}
+
+/* Image fill and scale on hover */
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-img {
+  transform: scale(1.05);
+}
+
+/* -- Overlay with project name, hidden by default */
+.project-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.75rem 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  color: #ffb411;  /* reference accent color */
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 0 0 12px 12px;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+/* Show overlay on hover */
+.project-card:hover .project-overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* -- Project info details below image */
+.project-info {
+  padding: 1rem;
+  color: #cfd4fa;
+  font-size: 0.95rem;
+  min-height: 65px; /* optional: make text areas consistent height */
+}
+
+/* Skills */
+.skills-section { padding: 4rem 0; text-align: center; background: white; }
+.skills-title { color: #263d87; font-size: 2rem; margin-bottom: 2rem; }
+.skills-list { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+.skill { background: #23244a; color: #fff; padding: 0.5rem 1.5rem; border-radius: 2em; transition: background 0.3s; }
+.skill:hover { background: #1fa2ff; }
+
+/* Testimonials */
+.testimonials-slider-section { padding: 4rem 0; background: #0b0f1a; color: white; }
+.testimonials-title { text-align: center; margin-bottom: 2rem; }
+.testimonials-slider { display: flex; gap: 2rem; will-change: transform; }
+.testimonial-card { min-width: 300px; background: #23244a; padding: 1.5rem; border-radius: 8px; }
+
+/* Contact */
+#contact { padding: 4rem 0; background: white; }
+.contact-flex { display: flex; flex-wrap: wrap; gap: 2rem; max-width: 1100px; margin: 0 auto; }
+.contact-info { flex: 1; }
+.contact-subtitle { font-size: 1.8rem; color: #263d87; }
+.contact-desc { color: #444; }
+.contact-form { flex: 1; display: flex; flex-direction: column; gap: 1rem; background: #f9fbff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.contact-form input, .contact-form textarea {
+  padding: 0.7rem; border: none; border-radius: 6px; background: #eaefff;
+}
+.contact-btn {
+  border: none; background: #ffb411; color: white; padding: 0.8rem; border-radius: 25px; font-weight: bold;
+  cursor: pointer; transition: background 0.3s;
+}
+.contact-btn:hover { background: #e6a50d; }
+
+/* Footer */
+footer { background: #0b0f1a; color: white; text-align: center; padding: 1.5rem; }
+.footer-links a { color: #ffb411; margin: 0 0.5rem; }
+
+/* Add space between footer email and social icons */
+.footer-email {
+  margin-bottom: 0.8rem; /* Adds some space below the email */
+}
+
+.footer-links {
+  margin-top: 0.8rem; /* Adds some space above the social icons */
+}
+
+@media(max-width:768px) {
+  .about-card-container, .contact-flex { flex-direction: column; }
+}
